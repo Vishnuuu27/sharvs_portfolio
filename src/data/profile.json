@@ -1,7 +1,7 @@
 {
   "name": "Sharvesh Vishnu K",
   "role": "AI/ML Engineer",
-  "tagline": "I build AI agents and Python automations that take repetitive work off people's plates.",
+  "tagline": "I build AI agents and Python automations that take repetitive work off your team, from turning PDFs and forms into structured data to connecting AI into everyday business workflows.",
   "available": "Available now for full-time roles and freelance projects",
   "location": "Chennai, India (open to Bangalore and Madurai)",
   "email": "sharveshvishnu00@gmail.com",
@@ -34,13 +34,11 @@
       "place": "Chennai, India",
       "dates": "08/2024 – 07/2026",
       "points": [
-        "Python Developer & AI/ML Automation Engineer building AI Agents that combine LLM reasoning with rule-based and ML-assisted decision logic for complex workflow automation.",
-        "Built and maintained REST APIs and web dashboards using Django and FastAPI to expose AI Agent and ML capabilities as production-ready backend services.",
-        "Developed FastAPI endpoints enabling AI agents to process requests, trigger automation workflows, and return structured responses in real time.",
-        "Integrated LLM APIs (Gemini, Llama) to orchestrate AI Agents, including retrieval-oriented and context-grounded response generation for structured document workflows.",
-        "Built and trained ML components (Scikit-learn) supporting predictive logic and intelligent decision-making within automation pipelines.",
-        "Ran data preprocessing and analytical workflows using Pandas, NumPy, and Scikit-learn to prepare and validate data feeding AI Agent pipelines.",
-        "Deployed AI Agents on AWS/Azure, managing scheduled jobs, logging, and performance monitoring for production ML services."
+        "Built AI agents that combine LLM reasoning (Gemini, Llama) with rule-based and ML-assisted decision logic to automate complex document workflows, including retrieval-oriented, context-grounded responses.",
+        "Exposed agent and ML capabilities as production REST APIs and web dashboards with FastAPI and Django; endpoints process requests, trigger automation workflows and return structured responses in real time.",
+        "Built and trained Scikit-learn components, and ran Pandas/NumPy preprocessing to prepare and validate the data feeding the agent pipelines.",
+        "Deployed agents on AWS/Azure with scheduled jobs, logging and performance monitoring.",
+        "Outcomes: manual data entry reduced by 60⁠–⁠80% on the PDF extraction project (see Projects); named Employee of the Month, 08/2025."
       ]
     },
     {
@@ -49,10 +47,8 @@
       "place": "Madurai",
       "dates": "05/2024 – 07/2024",
       "points": [
-        "Developed and optimized computer vision models (TensorFlow, PyTorch) for object detection, classification, and feature extraction.",
-        "Built image preprocessing and data pipelines using OpenCV, NumPy, and Python, improving model accuracy and preprocessing throughput.",
-        "Integrated trained ML/DL models with backend Python scripts and APIs to operationalize inference in real workflows.",
-        "Documented model training methodology, experiment results, and optimization steps for internal knowledge sharing."
+        "Built computer vision models (TensorFlow, PyTorch) for object detection, classification and feature extraction, with OpenCV/NumPy preprocessing pipelines that improved model accuracy and throughput.",
+        "Integrated trained models with backend Python scripts and APIs to run inference in real workflows, and documented training methodology and results for the team."
       ]
     },
     {
@@ -61,46 +57,45 @@
       "place": "Madurai",
       "dates": "06/2022 – 07/2022",
       "points": [
-        "Built backend CRUD modules and authentication flows using Django's MVC architecture; gained early exposure to relational data modeling and API integration.",
-        "Learned Git/GitHub version control and deployment fundamentals."
+        "Built backend CRUD modules and authentication flows with Django (MVC), and learned Git/GitHub and deployment fundamentals."
       ]
     }
   ],
   "skills": [
     {
-      "group": "ML / NLP",
+      "group": "AI / ML & LLMs",
       "items": [
+        "LLM APIs (Gemini, Llama)",
+        "Scikit-learn",
         "TensorFlow",
         "PyTorch",
-        "Scikit-learn",
-        "LLM APIs (Gemini, Llama)",
         "NLP",
         "OCR",
         "Computer Vision (OpenCV)"
       ]
     },
     {
-      "group": "Data & databases",
-      "items": [
-        "SQL",
-        "MongoDB",
-        "ChromaDB (vector DB)",
-        "PySpark",
-        "Pandas",
-        "NumPy"
-      ]
-    },
-    {
       "group": "Python & backend",
       "items": [
         "Python",
-        "OOP",
-        "Django",
         "FastAPI",
+        "Django",
         "Flask",
         "REST APIs",
+        "OOP",
         "WebSockets (basic)",
         "JavaScript"
+      ]
+    },
+    {
+      "group": "Data",
+      "items": [
+        "Pandas",
+        "NumPy",
+        "SQL",
+        "MongoDB",
+        "ChromaDB (vector DB)",
+        "PySpark"
       ]
     },
     {
@@ -112,24 +107,24 @@
       ]
     },
     {
-      "group": "Auth & security",
-      "items": [
-        "JWT",
-        "OAuth (basic)"
-      ]
-    },
-    {
       "group": "Tools & data viz",
       "items": [
         "Git",
         "GitHub",
         "Selenium",
+        "Power BI",
         "Tableau",
         "Matplotlib",
         "Seaborn",
-        "Power BI",
         "Excel",
         "Google Sheets"
+      ]
+    },
+    {
+      "group": "Auth & security",
+      "items": [
+        "JWT",
+        "OAuth (basic)"
       ]
     }
   ],
@@ -157,31 +152,37 @@
     "Small businesses and startups",
     "Agencies needing AI add-ons"
   ],
-  "servicesIntro": "Whatever your business needs to run smoothly, I will help you find a practical way to get there. My service packages are still being defined, so I start with a conversation rather than a fixed menu.",
+  "servicesIntro": "Whatever your business needs to run smoothly, I will help you find a practical way to get there. My packages are still being defined, so we start with a conversation. These are examples of the kind of work I can build.",
   "helpAreas": [
     {
       "title": "Repetitive tasks",
-      "text": "Hand off the manual, time-consuming work."
-    },
-    {
-      "title": "Creative-driven problems",
-      "text": "Fresh, practical thinking for problems without an obvious answer."
+      "text": "Hand off manual, time-consuming work.",
+      "example": "A Python script or scheduled job that runs a recurring task on its own, with logging so you can see what ran."
     },
     {
       "title": "Document processing",
-      "text": "Turning documents and forms into structured, usable data."
-    },
-    {
-      "title": "Business applications",
-      "text": "Digital tools and websites shaped around how you work."
-    },
-    {
-      "title": "Websites",
-      "text": "Design, development, content and ongoing updates for your business website."
+      "text": "Turn documents into structured, usable data.",
+      "example": "Pull details out of PDFs, invoices and forms with OCR and an LLM, then send them to your system."
     },
     {
       "title": "AI agent automation",
-      "text": "Connecting AI agents into your operations so work flows smoothly."
+      "text": "Connect AI into your day-to-day operations.",
+      "example": "An AI agent that handles incoming requests and triggers the right workflow in your existing tools."
+    },
+    {
+      "title": "Business applications",
+      "text": "Digital tools shaped around how you work.",
+      "example": "A FastAPI or Django service with a simple dashboard your team can use."
+    },
+    {
+      "title": "Websites",
+      "text": "Design, development, content and ongoing updates.",
+      "example": "A site for a service business or a local or online store, built and kept up to date."
+    },
+    {
+      "title": "Creative-driven problems",
+      "text": "Fresh, practical thinking when there is no obvious answer.",
+      "example": "Working with you to turn a rough idea into a small working prototype."
     }
   ],
   "process": [
@@ -204,5 +205,7 @@
   ],
   "engagement": "I am open to both one-off projects and ongoing work, depending on what you need.",
   "clientWork": "I have built websites for service companies, local stores and an online clothing shop, handling the full process: design, development, content and ongoing updates. I have also spent about two years automating repetitive business tasks using Python, AI models and FastAPI. Client work is kept anonymous, and some projects are ongoing.",
-  "clientWorkTodo": ""
+  "clientWorkTodo": "",
+  "audience": "Helping small businesses, startups and agencies, and open to full-time AI/ML and Python roles.",
+  "statusNote": "Available now. My most recent role, at Droidal, ran 08/2024 – 07/2026."
 }

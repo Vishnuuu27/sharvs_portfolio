@@ -16,7 +16,7 @@ const links = [['Projects','projects'],['About','about'],['Experience','experien
   <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
   <title>{fullTitle}</title>
   <meta name="description" content={description}>
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self'; media-src 'self'; frame-src https://www.youtube-nocookie.com https://www.youtube.com https://player.vimeo.com; form-action https://formspree.io mailto:; base-uri 'self'; object-src 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self'; media-src 'self'; frame-src https://www.youtube-nocookie.com https://www.youtube.com https://player.vimeo.com; connect-src https://formspree.io; form-action https://formspree.io mailto:; base-uri 'self'; object-src 'none'">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="theme-color" content="#1F3D2B">
   <meta property="og:title" content={fullTitle}><meta property="og:description" content={description}><meta property="og:type" content="website">
@@ -44,10 +44,12 @@ const links = [['Projects','projects'],['About','about'],['Experience','experien
     </p>
   </div></footer>
   <script is:inline>
-    const b=document.querySelector('.menu-btn'),l=document.getElementById('nav-list');
-    b.addEventListener('click',()=>{const o=l.classList.toggle('open');b.setAttribute('aria-expanded',o)});
-    l.addEventListener('click',e=>{if(e.target.closest('a')){l.classList.remove('open');b.setAttribute('aria-expanded','false')}});
-    document.addEventListener('keydown',e=>{if(e.key==='Escape'){l.classList.remove('open');b.setAttribute('aria-expanded','false')}});
+    const btn=document.querySelector(".menu-btn"),list=document.getElementById("nav-list");
+    const setOpen=(o)=>{list.classList.toggle("open",o);btn.setAttribute("aria-expanded",String(o));btn.textContent=o?"Close":"Menu"};
+    btn.addEventListener("click",()=>setOpen(!list.classList.contains("open")));
+    list.addEventListener("click",e=>{if(e.target.closest("a"))setOpen(false)});
+    document.addEventListener("click",e=>{if(!e.target.closest("header.site"))setOpen(false)});
+    document.addEventListener("keydown",e=>{if(e.key==="Escape"&&list.classList.contains("open")){setOpen(false);btn.focus()}});
   </script>
 </body>
 </html>

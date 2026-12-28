@@ -31,9 +31,12 @@ content:
     fields:
       - { name: title, label: Title, type: string, required: true }
       - { name: summary, label: Summary, type: string, required: true }
+      - { name: problem, label: Problem it solved, type: string, required: true }
       - { name: role, label: My role, type: string, required: true }
       - { name: dates, label: Dates, type: string, required: true }
       - { name: outcome, label: Outcome, type: string, required: true }
       - { name: stack, label: Tech stack, type: string, list: true }
+      - { name: demo, label: Live demo URL (optional), type: string }
+      - { name: repo, label: Code repository URL (optional), type: string }
       - { name: order, label: Display order, type: number, default: 99 }
       - { name: body, label: Details, type: rich-text }

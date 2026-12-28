@@ -12,10 +12,13 @@ const { Content } = await render(e);
   <section><div class="wrap prose">
     <p><a href={u("/#projects")}>← All projects</a></p>
     <h1 style="font-size:clamp(2rem,5vw,3rem)">{e.data.title}</h1>
-    <p class="meta"><strong>Role:</strong> {e.data.role} · {e.data.dates}</p>
-    <p class="outcome">{e.data.outcome}</p>
-    <ul class="tags">{e.data.stack.map(s => <li>{s}</li>)}</ul>
+    <dl class="facts">
+      <dt>Problem</dt><dd>{e.data.problem}</dd>
+      <dt>My role</dt><dd>{e.data.role} · {e.data.dates}</dd>
+      <dt>Result</dt><dd>{e.data.outcome}</dd>
+    </dl>
+    <ul class="tags" aria-label="Tools used">{e.data.stack.map(s => <li>{s}</li>)}</ul>
     <div style="margin-top:2rem"><Content /></div>
-    {e.data.link && <p><a class="btn ghost" href={e.data.link}>View project</a></p>}
+    {(e.data.demo || e.data.repo) && <p class="cta-row">{e.data.demo && <a class="btn primary" href={e.data.demo} target="_blank" rel="noopener">Live demo</a>}{e.data.repo && <a class="btn ghost" href={e.data.repo} target="_blank" rel="noopener">View code</a>}</p>}
   </div></section>
 </Base>

@@ -12,7 +12,9 @@ const projects = defineCollection({
     outcome: z.string(),
     stack: z.array(z.string()),
     order: z.number().default(99),
-    link: z.string().optional(),
+    problem: z.string(),
+    repo: z.string().optional(),
+    demo: z.string().optional(),
   }),
 });
 
