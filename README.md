@@ -1,5 +1,7 @@
 # Sharvesh Vishnu K — Portfolio (Astro + GitHub Pages)
 
+Full architecture, diagrams and maintenance guide: see [docs/README.md](docs/README.md).
+
 Run locally: `npm install`, then `npm run dev`. Build: `npm run build`.
 
 ## Updating

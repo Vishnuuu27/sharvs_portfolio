@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Sharvesh sprout logo">
+  <circle cx="32" cy="32" r="32" fill="#1F3D2B"/>
+  <path d="M32 50V30" stroke="#F7F3E8" stroke-width="3.2" stroke-linecap="round" fill="none"/>
+  <path d="M32 39C32 29 24 24 14 25c0 10 7 15 18 14Z" fill="#A9BFA0"/>
+  <path d="M32 31C32 21 39 15 50 15c0 10-7 17-18 16Z" fill="#F2D98B"/>
+  <path d="M19 51h26" stroke="#C8663E" stroke-width="3.2" stroke-linecap="round"/>
+</svg>

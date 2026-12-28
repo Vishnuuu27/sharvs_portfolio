@@ -20,6 +20,8 @@ const links = [['Projects','projects'],['About','about'],['Experience','experien
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="theme-color" content="#1F3D2B">
   <meta property="og:title" content={fullTitle}><meta property="og:description" content={description}><meta property="og:type" content="website">
+  <meta property="og:image" content={new URL(u("/og-image.png"), Astro.site).href}>
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="preload" as="font" type="font/woff2" href={frauncesUrl} crossorigin>
   <link rel="preload" as="font" type="font/woff2" href={dmSansUrl} crossorigin>
   <link rel="icon" type="image/svg+xml" href={u("/favicon.svg")}>
@@ -27,7 +29,7 @@ const links = [['Projects','projects'],['About','about'],['Experience','experien
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header class="site"><div class="wrap">
-    <a class="brand" href={u("/")}>Sharvesh<span>.</span></a>
+    <a class="brand" href={u("/")} aria-label="Sharvesh Vishnu K, home"><img src={u("/logo-mark.svg")} alt="" width="34" height="34"><span class="bn">Sharvesh<i>.</i></span></a>
     <button class="menu-btn" aria-expanded="false" aria-controls="nav-list">Menu</button>
     <nav aria-label="Main"><ul id="nav-list">
       {links.map(([l,id]) => <li><a href={id === 'journal' ? u('/journal/') : u(`/#${id}`)}>{l}</a></li>)}

@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 940" font-family="'DM Sans',Arial,sans-serif">
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1F3D2B"/></marker>
+    <marker id="ar2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#C8663E"/></marker>
+    <filter id="sh" x="-5%" y="-5%" width="110%" height="115%"><feDropShadow dx="4" dy="4" stdDeviation="0" flood-color="#A9BFA0"/></filter>
+    <style>
+      .t{font-family:Georgia,'Times New Roman',serif;font-weight:700;fill:#1F3D2B}
+      .b{fill:#FFFDF6;stroke:#1F3D2B;stroke-width:2.5}
+      .l{font-size:15px;fill:#1d2a22}
+      .s{font-size:13px;fill:#46564b}
+      .h{font-size:12px;font-weight:700;letter-spacing:2px;fill:#8f3f1c}
+      .z{fill:#DCE6D5}
+    </style>
+  </defs>
+  <rect width="1400" height="940" fill="#F7F3E8"/>
+  <text x="50" y="62" class="t" font-size="34">Sharvesh Vishnu K — Portfolio system design</text>
+  <text x="50" y="90" class="s" font-size="16">Static site: written once at build time, served as plain files. No server, database or login.</text>
+
+  <!-- ZONE 1 -->
+  <rect x="40" y="120" width="300" height="640" rx="22" class="z"/>
+  <text x="60" y="152" class="h">1 · AUTHOR</text>
+  <g filter="url(#sh)"><rect x="60" y="175" width="260" height="110" rx="16" class="b"/></g>
+  <text x="80" y="208" class="t" font-size="19">VS Code + Git</text>
+  <text x="80" y="232" class="s">Edit files on your PC,</text><text x="80" y="250" class="s">then git add · commit · push</text>
+  <g filter="url(#sh)"><rect x="60" y="315" width="260" height="110" rx="16" class="b"/></g>
+  <text x="80" y="348" class="t" font-size="19">Pages CMS (browser)</text>
+  <text x="80" y="372" class="s">Sign in with GitHub, write posts</text><text x="80" y="390" class="s">and upload photos in a form</text>
+  <g filter="url(#sh)"><rect x="60" y="455" width="260" height="130" rx="16" class="b"/></g>
+  <text x="80" y="488" class="t" font-size="19">Content files</text>
+  <text x="80" y="512" class="s">profile.json · projects/*.md</text><text x="80" y="530" class="s">journal/*.md · uploads/ · photo</text><text x="80" y="548" class="s">résumé PDF</text>
+  <text x="60" y="625" class="s">Schema check (content.config.ts)</text><text x="60" y="643" class="s">stops broken files at build time.</text>
+
+  <!-- ZONE 2 -->
+  <rect x="380" y="120" width="360" height="640" rx="22" class="z"/>
+  <text x="400" y="152" class="h">2 · GITHUB</text>
+  <g filter="url(#sh)"><rect x="400" y="175" width="320" height="120" rx="16" class="b"/></g>
+  <text x="420" y="208" class="t" font-size="19">Repo: sharvs_portfolio</text>
+  <text x="420" y="232" class="s">Version history, branch main.</text><text x="420" y="250" class="s">Push = start a deploy.</text>
+  <g filter="url(#sh)"><rect x="400" y="335" width="320" height="180" rx="16" class="b"/></g>
+  <text x="420" y="368" class="t" font-size="19">GitHub Actions (deploy.yml)</text>
+  <text x="420" y="396" class="l">① npm ci   install exact versions</text>
+  <text x="420" y="420" class="l">② astro build   make HTML/CSS</text>
+  <text x="420" y="444" class="l">③ optimise photo to WebP sizes</text>
+  <text x="420" y="468" class="l">④ upload dist/ as artefact</text>
+  <text x="420" y="492" class="s">about 1 minute end to end</text>
+  <text x="400" y="560" class="s">Build tool: Astro 7 · Node 22</text>
+  <text x="400" y="580" class="s">Plug-in: sitemap · Fonts: self-hosted</text>
+
+  <!-- ZONE 3 -->
+  <rect x="780" y="120" width="300" height="640" rx="22" class="z"/>
+  <text x="800" y="152" class="h">3 · HOSTING</text>
+  <g filter="url(#sh)"><rect x="800" y="175" width="260" height="150" rx="16" class="b"/></g>
+  <text x="820" y="208" class="t" font-size="19">GitHub Pages</text>
+  <text x="820" y="232" class="s">Serves static files over HTTPS</text><text x="820" y="250" class="s">from a global CDN.</text>
+  <text x="820" y="280" class="s" font-weight="700" fill="#1F3D2B">vishnuuu27.github.io</text><text x="820" y="298" class="s" font-weight="700" fill="#1F3D2B">/sharvs_portfolio/</text>
+  <g filter="url(#sh)"><rect x="800" y="365" width="260" height="195" rx="16" class="b"/></g>
+  <text x="820" y="398" class="t" font-size="19">Pages built</text>
+  <text x="820" y="424" class="l">/  home (all sections)</text>
+  <text x="820" y="446" class="l">/projects/&lt;id&gt;/  ×3</text>
+  <text x="820" y="468" class="l">/journal/  +  /journal/&lt;id&gt;/</text>
+  <text x="820" y="490" class="l">/404 · sitemap · favicon · PDF</text>
+  <text x="820" y="520" class="s">Base path set in astro.config.mjs</text><text x="820" y="538" class="s">and applied by utils/url.ts</text>
+
+  <!-- ZONE 4 -->
+  <rect x="1120" y="120" width="240" height="640" rx="22" class="z"/>
+  <text x="1140" y="152" class="h">4 · VISITOR</text>
+  <g filter="url(#sh)"><rect x="1140" y="175" width="200" height="150" rx="16" class="b"/></g>
+  <text x="1160" y="208" class="t" font-size="19">Browser</text>
+  <text x="1160" y="232" class="s">Phone or desktop.</text><text x="1160" y="250" class="s">Recruiters, clients.</text><text x="1160" y="268" class="s">Menu script: 1 tiny file.</text>
+  <g filter="url(#sh)"><rect x="1140" y="365" width="200" height="130" rx="16" class="b"/></g>
+  <text x="1160" y="398" class="t" font-size="19">Contact form</text>
+  <text x="1160" y="422" class="s">fetch POST, inline</text><text x="1160" y="440" class="s">thank-you message</text><text x="1160" y="458" class="s">+ honeypot spam field</text>
+
+  <!-- ZONE 5 external -->
+  <rect x="1120" y="790" width="240" height="120" rx="22" class="z"/>
+  <text x="1140" y="820" class="h">5 · FORM SERVICE</text>
+  <g filter="url(#sh)"><rect x="1140" y="835" width="200" height="60" rx="14" class="b"/></g>
+  <text x="1156" y="871" class="t" font-size="15">Formspree → Gmail</text>
+
+  <!-- security bar -->
+  <rect x="40" y="790" width="1040" height="120" rx="22" fill="#1F3D2B"/>
+  <text x="62" y="822" font-size="12" font-weight="700" letter-spacing="2" fill="#F2D98B">QUALITY AND SECURITY LAYERS</text>
+  <text x="62" y="850" font-size="15" fill="#F7F3E8">HTTPS · Content Security Policy · referrer policy · rel=noopener on external links · no secrets in the repo</text>
+  <text x="62" y="876" font-size="15" fill="#F7F3E8">Lighthouse: performance, accessibility, best practices and SEO all 100 · about 100 KB per page · 1 small script</text>
+  <text x="62" y="898" font-size="13" fill="#A9BFA0">Accessible: skip link, labels, focus rings, keyboard menu, reduced-motion support</text>
+
+  <!-- arrows -->
+  <path d="M320 230 H360 V235 H400" fill="none" stroke="#1F3D2B" stroke-width="3" marker-end="url(#ar)"/>
+  <path d="M320 370 H345 V245 H400" fill="none" stroke="#1F3D2B" stroke-width="3" marker-end="url(#ar)" opacity=".0"/>
+  <path d="M320 370 Q360 370 360 300 Q360 255 400 255" fill="none" stroke="#1F3D2B" stroke-width="3" marker-end="url(#ar)"/>
+  <path d="M560 295 V335" fill="none" stroke="#1F3D2B" stroke-width="3" marker-end="url(#ar)"/>
+  <path d="M720 425 H800 V300" fill="none" stroke="#1F3D2B" stroke-width="3" marker-end="url(#ar)" opacity="0"/>
+  <path d="M720 425 H760 Q780 425 780 400 L780 260 Q780 250 800 250" fill="none" stroke="#1F3D2B" stroke-width="3" marker-end="url(#ar)" opacity="0"/>
+  <path d="M720 425 H770 V250 H800" fill="none" stroke="#1F3D2B" stroke-width="3" marker-end="url(#ar)"/>
+  <path d="M930 325 V365" fill="none" stroke="#1F3D2B" stroke-width="3" marker-end="url(#ar)"/>
+  <path d="M1060 250 H1140" fill="none" stroke="#1F3D2B" stroke-width="3" marker-end="url(#ar)" marker-start="url(#ar)"/>
+  <path d="M1240 325 V365" fill="none" stroke="#C8663E" stroke-width="3" marker-end="url(#ar2)"/>
+  <path d="M1320 495 V835" fill="none" stroke="#C8663E" stroke-width="3" marker-end="url(#ar2)" stroke-dasharray="8 6"/>
+  <path d="M190 585 V690 H1090" fill="none" stroke="#A9BFA0" stroke-width="3" stroke-dasharray="3 6" opacity="0"/>
+  <text x="332" y="222" class="s" font-size="12" fill="#1F3D2B">push</text>
+  <text x="572" y="320" class="s" font-size="12" fill="#1F3D2B">triggers</text>
+  <text x="722" y="448" class="s" font-size="12" fill="#1F3D2B">deploy</text>
+  <text x="1072" y="226" class="s" font-size="12" fill="#1F3D2B">HTTPS</text>
+  <text x="1252" y="640" class="s" font-size="12" fill="#C8663E">message</text>
+  <text x="1170" y="347" class="s" font-size="12" fill="#C8663E">submit</text>
+</svg>
