@@ -1,0 +1,39 @@
+# Pages CMS config (https://pagescms.org) - lets you edit the site from a browser after signing in with GitHub.
+media:
+  input: src/assets
+  output: /src/assets
+content:
+  - name: journal
+    label: Journal posts
+    type: collection
+    path: src/content/journal
+    filename: "{year}-{month}-{day}-{primary}.md"
+    view:
+      fields: [title, date, draft]
+      primary: title
+      sort: [date]
+      default:
+        sort: date
+        order: desc
+    fields:
+      - { name: title, label: Title, type: string, required: true }
+      - { name: date, label: Date, type: date, required: true }
+      - { name: summary, label: One-line summary, type: string, required: true }
+      - { name: draft, label: Draft (hide from site), type: boolean, default: false }
+      - { name: body, label: Post, type: rich-text }
+  - name: projects
+    label: Projects
+    type: collection
+    path: src/content/projects
+    view:
+      fields: [title, dates]
+      primary: title
+    fields:
+      - { name: title, label: Title, type: string, required: true }
+      - { name: summary, label: Summary, type: string, required: true }
+      - { name: role, label: My role, type: string, required: true }
+      - { name: dates, label: Dates, type: string, required: true }
+      - { name: outcome, label: Outcome, type: string, required: true }
+      - { name: stack, label: Tech stack, type: string, list: true }
+      - { name: order, label: Display order, type: number, default: 99 }
+      - { name: body, label: Details, type: rich-text }

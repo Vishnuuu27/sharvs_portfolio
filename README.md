@@ -15,3 +15,6 @@ Push to `main`; in the GitHub repo enable Settings → Pages → Source: GitHub 
 
 ## Contact form (Formspree)
 Create a form at formspree.io, copy its URL (looks like `https://formspree.io/f/xxxxxxx`) into `formEndpoint` in `src/data/profile.json`. Until then the form opens the visitor's email app.
+
+## Edit in the browser (Pages CMS)
+Go to https://app.pagescms.org, sign in with GitHub, authorise it for the `sharvs_portfolio` repo, and use "Journal posts" or "Projects". Saving commits to GitHub and the site rebuilds itself.
