@@ -85,3 +85,10 @@ footer.site .wrap{display:flex;flex-wrap:wrap;gap:1rem 2rem;justify-content:spac
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}a.card:hover{transform:none}}
 @media(prefers-reduced-motion:no-preference){.doodle.a{animation:sway 6s ease-in-out infinite}}
 @keyframes sway{50%{transform:rotate(2deg)}}
+
+.contact-links{list-style:none;padding:0;margin:1.5rem 0 0;display:grid;gap:.8rem}
+.contact-link{display:flex;align-items:center;gap:1rem;padding:.9rem 1.1rem;background:var(--paper);border:2px solid var(--forest);border-radius:16px;text-decoration:none;color:var(--forest);transition:transform .2s,box-shadow .2s}
+.contact-link:hover{transform:translateY(-2px);box-shadow:4px 4px 0 var(--terra-2);color:var(--forest)}
+.contact-link .ci{flex:none;width:2.7rem;height:2.7rem;border-radius:50%;background:var(--forest);color:var(--butter);display:grid;place-items:center}
+.contact-link small{display:block;color:var(--muted);font-size:.8rem;letter-spacing:.06em;text-transform:uppercase}
+.contact-link strong{display:block;font-size:1.05rem;overflow-wrap:anywhere}
