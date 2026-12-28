@@ -11,7 +11,7 @@
 ![Lighthouse](https://img.shields.io/badge/Lighthouse-100%20%C2%B7%20100%20%C2%B7%20100%20%C2%B7%20100-C8663E?style=for-the-badge&logo=lighthouse&logoColor=white)
 ![No server](https://img.shields.io/badge/Backend-none-F2D98B?style=for-the-badge&labelColor=1F3D2B)
 
-[**Live site**](https://vishnuuu27.github.io/sharvs_portfolio/) · [**Repository**](https://github.com/Vishnuuu27/sharvs_portfolio) · [**Code walkthrough**](CODE_GUIDE.md) · [**Edit in browser**](https://app.pagescms.org)
+[**Live site**](https://vishnuuu27.github.io/sharvs_portfolio/) · [**Repository**](https://github.com/Vishnuuu27/sharvs_portfolio) · [**Code walkthrough**](CODE_GUIDE.md) · [**Code flow**](CODE_FLOW.md) · [**Edit in browser**](https://app.pagescms.org)
 
 </div>
 
