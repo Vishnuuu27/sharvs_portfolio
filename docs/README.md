@@ -50,6 +50,8 @@ A personal portfolio with three jobs: help me get hired, attract clients, and bu
 
 ![System design diagram](system-design.png)
 
+![Code flow diagram](code-flow.png)
+
 *Editable source: [system-design.svg](system-design.svg).*
 
 **Principle:** the site is built once, at publish time, into plain files. Nothing runs on a server when someone visits. That keeps it fast, cheap (free) and hard to attack.

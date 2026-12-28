@@ -5,6 +5,10 @@ See also: [README.md](README.md) (architecture and upkeep) and [CODE_GUIDE.md](C
 
 ---
 
+![Code flow diagram](code-flow.png)
+
+*Editable source: [code-flow.svg](code-flow.svg).*
+
 ## 1. Short answers
 
 | Question | Answer |
