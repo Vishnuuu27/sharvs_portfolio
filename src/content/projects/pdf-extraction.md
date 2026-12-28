@@ -3,7 +3,7 @@ title: AI-Powered PDF Extraction & Automation
 summary: Extracting medical records and updating system applications using AI.
 role: Python Developer & AI/ML Automation Engineer, Droidal
 dates: 11/2024 – 07/2026
-problem: Medical records, reports, invoices and forms arrived as unstructured documents that had to be entered into client systems by hand.
+problem: Client information in documents was entered into client systems by hand, a repetitive manual process.
 outcome: Reduced manual data entry by 60⁠–⁠80%.
 stack: [Python, OCR (Tesseract), LLM APIs, NLP, JSON extraction, FastAPI, Selenium, Cloud deployment]
 order: 1

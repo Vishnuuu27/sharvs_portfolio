@@ -3,7 +3,7 @@ title: EmoTunes — Musical Recommendations using Facial Expressions
 summary: A music recommender that reads facial emotion and picks matching songs.
 role: Developer
 dates: 08/2023 – 03/2024
-problem: Recommending music that matches how a listener feels, by reading their facial expression.
+problem: Listeners needed music recommendations that reflected how they were feeling. The project uses a listener's facial expression to recommend music that matches their mood.
 outcome: Improved model accuracy through data augmentation and hyperparameter tuning.
 stack: [Python, CNN, OpenCV, MongoDB]
 order: 2

@@ -3,7 +3,7 @@ title: Surgical Blade Sharpness Detection
 summary: Image-based classification of blade sharpness (sharp / moderately worn / dull).
 role: Computer Vision Intern, Maxelerator Foundation
 dates: 04/2024 – 07/2024
-problem: Surgical blade sharpness was checked by manual inspection.
+problem: Blade sharpness was checked through manual inspection. The project automates that check and reduces error rates.
 outcome: Delivered a deployable solution that automated manual inspection and reduced error rates.
 stack: [TensorFlow, PyTorch, Scikit-learn, OpenCV, NumPy]
 order: 3
