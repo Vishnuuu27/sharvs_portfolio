@@ -3,6 +3,8 @@ import '@fontsource-variable/fraunces';
 import '@fontsource-variable/dm-sans';
 import '../styles/global.css';
 import { u } from '../utils/url';
+import frauncesUrl from '@fontsource-variable/fraunces/files/fraunces-latin-wght-normal.woff2?url';
+import dmSansUrl from '@fontsource-variable/dm-sans/files/dm-sans-latin-wght-normal.woff2?url';
 import p from '../data/profile.json';
 const { title, description = `${p.name} — ${p.role}. ${p.tagline}` } = Astro.props;
 const fullTitle = title ? `${title} · ${p.name}` : `${p.name} — ${p.role}`;
@@ -14,8 +16,12 @@ const links = [['Projects','projects'],['About','about'],['Experience','experien
   <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
   <title>{fullTitle}</title>
   <meta name="description" content={description}>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self'; media-src 'self'; frame-src https://www.youtube-nocookie.com https://www.youtube.com https://player.vimeo.com; form-action https://formspree.io mailto:; base-uri 'self'; object-src 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="theme-color" content="#1F3D2B">
   <meta property="og:title" content={fullTitle}><meta property="og:description" content={description}><meta property="og:type" content="website">
+  <link rel="preload" as="font" type="font/woff2" href={frauncesUrl} crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href={dmSansUrl} crossorigin>
   <link rel="icon" type="image/svg+xml" href={u("/favicon.svg")}>
 </head>
 <body>
