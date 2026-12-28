@@ -1,0 +1,208 @@
+{
+  "name": "Sharvesh Vishnu K",
+  "role": "AI/ML Engineer",
+  "tagline": "I build AI agents and Python automations that take repetitive work off people's plates.",
+  "available": "Available now for full-time roles and freelance projects",
+  "location": "Chennai, India (open to Bangalore and Madurai)",
+  "email": "sharveshvishnu00@gmail.com",
+  "phone": "9488267400",
+  "linkedin": "https://www.linkedin.com/in/sharvesh-vishnu-k-724b911bb/",
+  "github": "https://github.com/Vishnuuu27",
+  "formEndpoint": "https://formspree.io/f/mnpvwdnk",
+  "resume": "/Sharvesh-Vishnu-K-Resume.pdf",
+  "summary": "Python developer with 2 years of hands-on experience building automation workflows and AI-enabled backend applications. Experienced in developing REST APIs with FastAPI and Django, integrating LLMs and ML models into business workflows, and processing structured and unstructured data using Python, Pandas, NumPy, SQL, and OCR. Strong interest in developing scalable Python applications and applying AI to practical business problems.",
+  "values": [
+    {
+      "title": "Curious learner",
+      "text": "I keep learning about AI and look for practical ways to use it."
+    },
+    {
+      "title": "Practical problem-solver",
+      "text": "I use AI, automation and digital tools to make useful solutions."
+    },
+    {
+      "title": "Results-driven",
+      "text": "I want to understand a business’s needs and make its work or customer experience easier."
+    }
+  ],
+  "interests": "Keeping up with AI, using it to build practical solutions, reading, learning how to create business-focused digital marketing solutions, automating tasks, photography, videography and content creation.",
+  "learning": "Currently exploring digital marketing and business analysis alongside my AI/ML work.",
+  "experience": [
+    {
+      "title": "Software Engineer",
+      "org": "Droidal",
+      "place": "Chennai, India",
+      "dates": "08/2024 – 07/2026",
+      "points": [
+        "Python Developer & AI/ML Automation Engineer building AI Agents that combine LLM reasoning with rule-based and ML-assisted decision logic for complex workflow automation.",
+        "Built and maintained REST APIs and web dashboards using Django and FastAPI to expose AI Agent and ML capabilities as production-ready backend services.",
+        "Developed FastAPI endpoints enabling AI agents to process requests, trigger automation workflows, and return structured responses in real time.",
+        "Integrated LLM APIs (Gemini, Llama) to orchestrate AI Agents, including retrieval-oriented and context-grounded response generation for structured document workflows.",
+        "Built and trained ML components (Scikit-learn) supporting predictive logic and intelligent decision-making within automation pipelines.",
+        "Ran data preprocessing and analytical workflows using Pandas, NumPy, and Scikit-learn to prepare and validate data feeding AI Agent pipelines.",
+        "Deployed AI Agents on AWS/Azure, managing scheduled jobs, logging, and performance monitoring for production ML services."
+      ]
+    },
+    {
+      "title": "Computer Vision Intern",
+      "org": "Maxelerator Foundation",
+      "place": "Madurai",
+      "dates": "05/2024 – 07/2024",
+      "points": [
+        "Developed and optimized computer vision models (TensorFlow, PyTorch) for object detection, classification, and feature extraction.",
+        "Built image preprocessing and data pipelines using OpenCV, NumPy, and Python, improving model accuracy and preprocessing throughput.",
+        "Integrated trained ML/DL models with backend Python scripts and APIs to operationalize inference in real workflows.",
+        "Documented model training methodology, experiment results, and optimization steps for internal knowledge sharing."
+      ]
+    },
+    {
+      "title": "Web Associates Intern",
+      "org": "WebgApp",
+      "place": "Madurai",
+      "dates": "06/2022 – 07/2022",
+      "points": [
+        "Built backend CRUD modules and authentication flows using Django's MVC architecture; gained early exposure to relational data modeling and API integration.",
+        "Learned Git/GitHub version control and deployment fundamentals."
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "group": "ML / NLP",
+      "items": [
+        "TensorFlow",
+        "PyTorch",
+        "Scikit-learn",
+        "LLM APIs (Gemini, Llama)",
+        "NLP",
+        "OCR",
+        "Computer Vision (OpenCV)"
+      ]
+    },
+    {
+      "group": "Data & databases",
+      "items": [
+        "SQL",
+        "MongoDB",
+        "ChromaDB (vector DB)",
+        "PySpark",
+        "Pandas",
+        "NumPy"
+      ]
+    },
+    {
+      "group": "Python & backend",
+      "items": [
+        "Python",
+        "OOP",
+        "Django",
+        "FastAPI",
+        "Flask",
+        "REST APIs",
+        "WebSockets (basic)",
+        "JavaScript"
+      ]
+    },
+    {
+      "group": "Cloud & deployment",
+      "items": [
+        "AWS",
+        "Azure",
+        "Google Cloud"
+      ]
+    },
+    {
+      "group": "Auth & security",
+      "items": [
+        "JWT",
+        "OAuth (basic)"
+      ]
+    },
+    {
+      "group": "Tools & data viz",
+      "items": [
+        "Git",
+        "GitHub",
+        "Selenium",
+        "Tableau",
+        "Matplotlib",
+        "Seaborn",
+        "Power BI",
+        "Excel",
+        "Google Sheets"
+      ]
+    }
+  ],
+  "education": {
+    "degree": "B.Tech – Artificial Intelligence and Data Science",
+    "school": "Kamaraj College of Engineering and Technology",
+    "dates": "08/2020 – 04/2024",
+    "cgpa": "7.52",
+    "coursework": "Computer Networks, Database Management Systems, Object-Oriented Programming, Machine Learning, AI, Computer Vision, System Design"
+  },
+  "certifications": [
+    "Python for Machine Learning — LinkedIn & The Knowledge Academy",
+    "Deep Learning — Infosys Springboard",
+    "Google AI Essentials — Coursera",
+    "SQL Hands On — Skillrack",
+    "Python Professional Training — The Knowledge Academy",
+    "CCNA – Routing and Switching / Introduction to Networks — Cisco Academy"
+  ],
+  "achievements": [
+    "Employee of the Month (08/2025), Droidal — recognized for AI Agent development and automation contributions",
+    "Placement Achiever Award (2024), KCET",
+    "Microsoft Conference Participant (2022)"
+  ],
+  "clients": [
+    "Small businesses and startups",
+    "Agencies needing AI add-ons"
+  ],
+  "servicesIntro": "Whatever your business needs to run smoothly, I will help you find a practical way to get there. My service packages are still being defined, so I start with a conversation rather than a fixed menu.",
+  "helpAreas": [
+    {
+      "title": "Repetitive tasks",
+      "text": "Hand off the manual, time-consuming work."
+    },
+    {
+      "title": "Creative-driven problems",
+      "text": "Fresh, practical thinking for problems without an obvious answer."
+    },
+    {
+      "title": "Document processing",
+      "text": "Turning documents and forms into structured, usable data."
+    },
+    {
+      "title": "Business applications",
+      "text": "Digital tools and websites shaped around how you work."
+    },
+    {
+      "title": "Websites",
+      "text": "Design, development, content and ongoing updates for your business website."
+    },
+    {
+      "title": "AI agent automation",
+      "text": "Connecting AI agents into your operations so work flows smoothly."
+    }
+  ],
+  "process": [
+    {
+      "title": "Understand",
+      "text": "I learn about your business, goals and pain points."
+    },
+    {
+      "title": "Propose",
+      "text": "I suggest a practical solution and we agree on scope and timeline."
+    },
+    {
+      "title": "Build",
+      "text": "I build or set up the solution and share progress for your feedback."
+    },
+    {
+      "title": "Hand over",
+      "text": "I hand it over with clear guidance, and we can discuss ongoing support if needed."
+    }
+  ],
+  "engagement": "I am open to both one-off projects and ongoing work, depending on what you need.",
+  "clientWork": "I have built websites for service companies, local stores and an online clothing shop, handling the full process: design, development, content and ongoing updates. I have also spent about two years automating repetitive business tasks using Python, AI models and FastAPI. Client work is kept anonymous, and some projects are ongoing.",
+  "clientWorkTodo": ""
+}

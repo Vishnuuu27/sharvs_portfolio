@@ -1,0 +1,17 @@
+# Sharvesh Vishnu K — Portfolio (Astro + GitHub Pages)
+
+Run locally: `npm install`, then `npm run dev`. Build: `npm run build`.
+
+## Updating
+- **Journal post:** add `src/content/journal/YYYY-MM-DD-title.md` with `title`, `date`, `summary` front matter (set `draft: true` to hide). Commit and push.
+- **Project:** add `src/content/projects/name.md` (fields: title, summary, role, dates, outcome, stack, order).
+- **Résumé facts, skills, links, contact form endpoint:** edit `src/data/profile.json`.
+- **Résumé PDF:** replace `public/Sharvesh-Vishnu-K-Resume.pdf`.
+- **Photo:** replace `src/assets/sharvesh.jpg`.
+- Search for `TODO(ask Sharvesh)` to find remaining placeholders.
+
+## Deploy
+Push to `main`; in the GitHub repo enable Settings → Pages → Source: GitHub Actions. Set `site` (and `base` for a project repo) in `astro.config.mjs`.
+
+## Contact form (Formspree)
+Create a form at formspree.io, copy its URL (looks like `https://formspree.io/f/xxxxxxx`) into `formEndpoint` in `src/data/profile.json`. Until then the form opens the visitor's email app.
