@@ -1,5 +1,6 @@
 ---
 import { getCollection } from 'astro:content';
+import { u } from '../../utils/url';
 import Base from '../../layouts/Base.astro';
 const posts = (await getCollection('journal', ({ data }) => !data.draft)).sort((a, b) => +b.data.date - +a.data.date);
 ---
@@ -9,7 +10,7 @@ const posts = (await getCollection('journal', ({ data }) => !data.draft)).sort((
     <p class="lead">What I am learning, my opinions, my achievements, and what I am going through along the way.</p>
     <ul class="post-list">{posts.map(po => (
       <li class="card"><time datetime={po.data.date.toISOString()}>{po.data.date.toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'})}</time>
-      <h2 style="font-size:1.4rem"><a href={`/journal/${po.id}/`}>{po.data.title}</a></h2><p style="margin:0">{po.data.summary}</p></li>
+      <h2 style="font-size:1.4rem"><a href={u(`/journal/${po.id}/`)}>{po.data.title}</a></h2><p style="margin:0">{po.data.summary}</p></li>
     ))}</ul>
   </div></section>
 </Base>

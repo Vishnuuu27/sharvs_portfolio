@@ -1,5 +1,6 @@
 ---
 import { getCollection, render } from 'astro:content';
+import { u } from '../../utils/url';
 import Base from '../../layouts/Base.astro';
 export async function getStaticPaths() {
   return (await getCollection('journal', ({ data }) => !data.draft)).map(e => ({ params: { id: e.id }, props: { e } }));
@@ -9,7 +10,7 @@ const { Content } = await render(e);
 ---
 <Base title={e.data.title} description={e.data.summary}>
   <section><div class="wrap prose">
-    <p><a href="/journal/">← Journal</a></p>
+    <p><a href={u("/journal/")}>← Journal</a></p>
     <h1 style="font-size:clamp(2rem,5vw,3rem)">{e.data.title}</h1>
     <p class="meta"><time datetime={e.data.date.toISOString()}>{e.data.date.toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'})}</time></p>
     <Content />

@@ -2,10 +2,10 @@
 import '@fontsource-variable/fraunces';
 import '@fontsource-variable/dm-sans';
 import '../styles/global.css';
+import { u } from '../utils/url';
 import p from '../data/profile.json';
 const { title, description = `${p.name} — ${p.role}. ${p.tagline}` } = Astro.props;
 const fullTitle = title ? `${title} · ${p.name}` : `${p.name} — ${p.role}`;
-const home = Astro.url.pathname === '/' ? '' : '/';
 const links = [['Projects','projects'],['About','about'],['Experience','experience'],['Services','services'],['Journal','journal'],['Contact','contact']];
 ---
 <!doctype html>
@@ -16,17 +16,17 @@ const links = [['Projects','projects'],['About','about'],['Experience','experien
   <meta name="description" content={description}>
   <meta name="theme-color" content="#1F3D2B">
   <meta property="og:title" content={fullTitle}><meta property="og:description" content={description}><meta property="og:type" content="website">
-  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
-  <link rel="alternate" type="application/rss+xml" title="Journal" href="/rss.xml">
+  <link rel="icon" type="image/svg+xml" href={u("/favicon.svg")}>
+  <link rel="alternate" type="application/rss+xml" title="Journal" href={u("/rss.xml")}>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header class="site"><div class="wrap">
-    <a class="brand" href="/">Sharvesh<span>.</span></a>
+    <a class="brand" href={u("/")}>Sharvesh<span>.</span></a>
     <button class="menu-btn" aria-expanded="false" aria-controls="nav-list">Menu</button>
     <nav aria-label="Main"><ul id="nav-list">
-      {links.map(([l,id]) => <li><a href={id === 'journal' ? '/journal/' : `${home || '/'}#${id}`}>{l}</a></li>)}
-      <li><a href={p.resume} target="_blank" rel="noopener">Résumé</a></li>
+      {links.map(([l,id]) => <li><a href={id === 'journal' ? u('/journal/') : u(`/#${id}`)}>{l}</a></li>)}
+      <li><a href={u(p.resume)} target="_blank" rel="noopener">Résumé</a></li>
     </ul></nav>
   </div></header>
   <main id="main"><slot /></main>
@@ -36,7 +36,7 @@ const links = [['Projects','projects'],['About','about'],['Experience','experien
       <a href={`mailto:${p.email}`}>Email</a> ·
       {p.linkedin ? <a href={p.linkedin}>LinkedIn</a> : <span>LinkedIn (coming soon)</span>} ·
       {p.github ? <a href={p.github}>GitHub</a> : <span>GitHub (coming soon)</span>} ·
-      <a href="/rss.xml">RSS</a>
+      <a href={u("/rss.xml")}>RSS</a>
     </p>
   </div></footer>
   <script is:inline>

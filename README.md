@@ -11,7 +11,7 @@ Run locally: `npm install`, then `npm run dev`. Build: `npm run build`.
 - Search for `TODO(ask Sharvesh)` to find remaining placeholders.
 
 ## Deploy
-Push to `main`; in the GitHub repo enable Settings → Pages → Source: GitHub Actions. Set `site` (and `base` for a project repo) in `astro.config.mjs`.
+Push to `main`; in the GitHub repo enable Settings → Pages → Source: GitHub Actions. Live at https://vishnuuu27.github.io/sharvs_portfolio/ (`site` and `base` are set in `astro.config.mjs`).
 
 ## Contact form (Formspree)
 Create a form at formspree.io, copy its URL (looks like `https://formspree.io/f/xxxxxxx`) into `formEndpoint` in `src/data/profile.json`. Until then the form opens the visitor's email app.
