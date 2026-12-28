@@ -92,3 +92,6 @@ footer.site .wrap{display:flex;flex-wrap:wrap;gap:1rem 2rem;justify-content:spac
 .contact-link .ci{flex:none;width:2.7rem;height:2.7rem;border-radius:50%;background:var(--forest);color:var(--butter);display:grid;place-items:center}
 .contact-link small{display:block;color:var(--muted);font-size:.8rem;letter-spacing:.06em;text-transform:uppercase}
 .contact-link strong{display:block;font-size:1.05rem;overflow-wrap:anywhere}
+.prose img,.prose video{border-radius:16px;margin:1.5rem 0}
+.prose video{width:100%;height:auto}
+.prose iframe{width:100%;aspect-ratio:16/9;height:auto;border:0;border-radius:16px;margin:1.5rem 0}

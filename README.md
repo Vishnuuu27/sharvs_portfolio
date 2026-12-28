@@ -18,3 +18,8 @@ Create a form at formspree.io, copy its URL (looks like `https://formspree.io/f/
 
 ## Edit in the browser (Pages CMS)
 Go to https://app.pagescms.org, sign in with GitHub, authorise it for the `sharvs_portfolio` repo, and use "Journal posts" or "Projects". Saving commits to GitHub and the site rebuilds itself.
+
+## Photos and videos in posts
+- Upload photos in Pages CMS (they go to `public/uploads`) and insert them in the post. Keep photos under ~1 MB (resize first).
+- Videos: paste a YouTube/Vimeo `<iframe>` embed (best for speed and repo size), or upload a short `.mp4` (keep under ~25 MB).
+- See `src/content/journal/_example-media.txt` for the exact syntax.

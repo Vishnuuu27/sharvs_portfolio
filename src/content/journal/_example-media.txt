@@ -1,0 +1,5 @@
+(Not a post.) Media examples for markdown posts:
+
+Photo uploaded through Pages CMS:   ![Describe the photo](/sharvs_portfolio/uploads/photo.jpg)
+Small video file in uploads:        <video controls src="/sharvs_portfolio/uploads/clip.mp4"></video>
+YouTube/Vimeo (recommended):        <iframe src="https://www.youtube.com/embed/VIDEO_ID" title="Video title" allowfullscreen></iframe>

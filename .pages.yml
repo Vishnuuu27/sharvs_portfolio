@@ -1,7 +1,7 @@
 # Pages CMS config (https://pagescms.org) - lets you edit the site from a browser after signing in with GitHub.
 media:
-  input: src/assets
-  output: /src/assets
+  input: public/uploads
+  output: /sharvs_portfolio/uploads
 content:
   - name: journal
     label: Journal posts
